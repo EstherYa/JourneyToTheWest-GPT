@@ -2,7 +2,7 @@
 
 A from-scratch, character-level Chinese GPT trained on *Journey to the West* on a MacBook Air (Apple M5, 16 GB unified memory).
 
-本项目基于 Karpathy 的 nanoGPT，在《西游记》语料上从随机初始化开始训练小型中文 GPT，探索上下文长度与特征向量维度对预测性能和文本生成的影响。本项目是教育与探索性研究项目，不是面向实际问答的通用语言模型。
+本项目基于 Karpathy 的 nanoGPT，在《西游记》语料上从随机初始化开始训练小型中文 GPT，探索上下文长度与特征向量维度对预测性能和文本生成的影响。本项目是探索性项目，不是面向实际问答的通用语言模型。
 
 ## Overview
 
