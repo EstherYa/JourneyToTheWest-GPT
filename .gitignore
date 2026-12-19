@@ -1,0 +1,20 @@
+# JourneyToTheWest-GPT: local data, weights, logs, and secrets
+outputs/
+out*/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.pkl
+*.log
+data/journey_to_west/*.txt
+data/journey_to_west/*.zip
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+venv/
+.env
+.env.*
+*.pem

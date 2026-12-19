@@ -1,0 +1,4 @@
+experiment,context,embedding,batch,tokens_per_iteration,best_val_step,best_val_loss,best_val_perplexity,final_train_loss,final_val_loss,final_gap
+baseline,128,192,16,2048,4250,4.2813,72.3344,3.2998,4.3135,1.0137
+ctx256,256,192,8,2048,4750,4.3293,75.8911,3.4101,4.3343,0.9242
+emb288,128,288,16,2048,4500,4.2887,72.8717,2.9472,4.3138,1.3666
